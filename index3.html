@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Smart Bank ATM</title>
+
+<link rel="stylesheet" href="style3.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="atm">
+
+<header>
+
+<img src="https://cdn-icons-png.flaticon.com/512/2830/2830284.png">
+
+<h2>Smart Bank ATM</h2>
+
+</header>
+
+
+<!-- CARD INSERT SCREEN -->
+
+<div id="cardScreen">
+
+<div class="card"></div>
+
+<h3>Insert ATM Card</h3>
+
+<button onclick="insertCard()">Insert Card</button>
+
+</div>
+
+
+<!-- PIN SCREEN -->
+
+<div id="pinScreen">
+
+<h3>Enter PIN</h3>
+
+<input type="password" id="pinInput" readonly>
+
+<div class="keypad">
+
+<button onclick="press(1)">1</button>
+<button onclick="press(2)">2</button>
+<button onclick="press(3)">3</button>
+
+<button onclick="press(4)">4</button>
+<button onclick="press(5)">5</button>
+<button onclick="press(6)">6</button>
+
+<button onclick="press(7)">7</button>
+<button onclick="press(8)">8</button>
+<button onclick="press(9)">9</button>
+
+<button onclick="clearPin()">C</button>
+<button onclick="press(0)">0</button>
+<button onclick="login()">OK</button>
+
+</div>
+
+<p id="error"></p>
+
+</div>
+
+
+<!-- DASHBOARD -->
+
+<div id="dashboard">
+
+<div class="menu">
+
+<button onclick="showBalance()">Balance</button>
+<button onclick="withdrawUI()">Withdraw</button>
+<button onclick="depositUI()">Deposit</button>
+<button onclick="showHistory()">History</button>
+<button onclick="showGraph()">Graph</button>
+<button onclick="logout()">Exit</button>
+
+</div>
+
+<div id="screen"></div>
+
+</div>
+
+</div>
+
+<script src="script5.js"></script>
+
+</body>
+</html>
